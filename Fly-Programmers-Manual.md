@@ -1,0 +1,1 @@
+Here you can find the [Programmer's Manual](https://github.com/fly-lang/fly/blob/main/docs/README.md)
