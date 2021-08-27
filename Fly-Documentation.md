@@ -1,5 +1,3 @@
-## Fly Documentation
-
 The Fly Programming Language is an open source project to simplify programmer's work.
 Fly takes the best features from all known technologies for creating the best language without changing your habit.
 It is based on LLVM 
