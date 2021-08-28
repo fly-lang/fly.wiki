@@ -13,5 +13,5 @@ Starting to know programming language syntax and basic rules.
 ### [Fly Command Guide](https://github.com/fly-lang/fly/wiki/Fly-Command-Guide)
 Launching the CLI command with different parameters and options to obtain desired outputs.
 
-### [Fly Programmer's Manual](https://github.com/fly-lang/fly/blob/main/docs/README.md)
+### [Fly Programmer's Manual](https://github.com/fly-lang/fly/wiki/Fly-Programmers-Manual)
 Contributing to the project by knowing the source code structure.
