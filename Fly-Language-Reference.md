@@ -59,13 +59,44 @@ Is declared at top level of the source code, it is not contained into a function
 ```
 int g
 
-f() { ... }
+int f() { ... }
 
 ```
 
 ## Functions
+A function is composed by:
+- a scope (public, private or default).
+- a type.
+- an identifier name.
+- possibly empty or comma-separated list of the parameters.
+- the body with instructions. 
+
+```
+[public|private] [type] [identifier]([parameter1  [, parameter2 ...]]) { 
+    [instructions ...]
+}
+```
+
+### Function declaration
+Function declaration permit to define the function and its behavior, this is mandatory to make the function invocable.
+The return type in the body must be of the same type of the function type, if the function is void you don't need to return.
+
+```
+int do(int a) { 
+  return a 
+}
+```
+
+### Function call
+You can call a function by invoking its name, with the correct number, order and type of parameters and (if is not void) by assigning to a var of the correct function type.
+
+```
+do(1)
+```
 
 ### Operations
+These are the operations allowed:
+
 
 ## Flow Control
 
