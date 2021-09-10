@@ -198,6 +198,12 @@ while a < 10 {
 #### For
 With for loop you can iterate in a controlled way, by an initialization, a condition and an increment.
 
+```
+for int i=1; i<10; i++ {
+    ...
+}
+```
+
 ## Namespace
 You can define a Namespace for grouping parts of source or close visibility like in a package.
 The namespace declaration must be the first of the module, if you don't specify a namespace it takes the ```default``` namespace.
@@ -226,11 +232,34 @@ The import keyword permit to import a namespace in the current source of code.
 
 ### Scopes
 Each declaration (like global variable and function) has a scope, different scopes exist with different visibility level:
-- private: visible only into current module.
-- default: visible into current module and all modules declared with the same namespace.
-- public: visible into current module, in and out of the current namespace modules.
+
+#### Private
+Visible only into current module.
+
+```
+private int a
+```
+
+#### Default
+Visible into current module and all modules declared with the same namespace.
+
+```
+int a
+```
+
+#### Public
+Visible into current module, in and out of the current namespace modules.
+
+```
+public int a
+```
 
 ### Qualifiers
-All Variables can be declared with qualifiers:
-- const: represents a constant value, so a variable which cannot be modified after the first assignment.
+All Variables can be declared with qualifiers.
 
+#### Constant
+Represents a constant value, so a variable which cannot be modified after the first assignment.
+
+```
+const public int a = 1;
+```
