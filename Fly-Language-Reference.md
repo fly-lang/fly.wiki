@@ -95,8 +95,79 @@ do(1)
 ```
 
 ### Operations
-These are the operations allowed:
+These are the operations allowed.
 
+#### Arithmetic operations
+
+Add +
+
+Subtract -
+
+Multiuply *
+
+Division /
+
+Module %
+
+And &
+
+Or |
+
+Xor ^
+
+Shift right >>
+
+Shift left <<
+
+Increment ++
+
+Decrement --
+
+#### Boolean operations
+
+AND &&
+
+OR  ||
+
+NOT !
+
+#### Comparations
+
+Equal ==
+
+Not equal !=
+
+Less than <
+
+Less than or equal <=
+
+Greater than >
+
+Greater than or equal >=
+
+#### Assignments
+
+Assignment =
+
+Sum and assign +=
+
+Subtract and assign -=
+
+Multiply and assign *=
+
+Divide and assign /=
+
+Module %=
+
+And and assign &=
+
+Or and assign |=
+
+Shift left and assign <<=
+
+Shift right and assign >>=
+
+Xor and assign ^=
 
 ## Flow Control
 
