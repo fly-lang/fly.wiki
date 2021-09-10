@@ -146,25 +146,91 @@ Description | Operator
 | Xor and assign | ^=
 
 ## Flow Control
+Fly permit to create different control statements for changing the flow control of the running program.
 
 ### Condition
+All of these are based on condition statement.
 
 #### If Else
+This is the base condition used for checking an expression and choosing between two branch, if the result is true take the first way, else take the second. You can enhance the number of ways by adding more else if serially.
+
+```
+if a == 1 {
+
+} elsif a == 2 {
+
+} else {
+
+}
+```
 
 #### Switch Case
+This statement permit to evaluate if one expression is equal to one ore more values.
+
+```
+switch a {
+  case 1:
+    ...
+
+    break
+  case 2:
+    ...
+
+    break
+  default:
+    ...
+
+}
+```
 
 ### Loop
+All of these are based on cycle loop of statements.
 
 #### While
+While loop repeat until the condition is true.
+
+```
+while a < 10 {
+    ...
+}
+```
 
 #### For
+With for loop you can iterate in a controlled way, by an initialization, a condition and an increment.
 
 ## Namespace
+You can define a Namespace for grouping parts of source or close visibility like in a package.
+The namespace declaration must be the first of the module, if you don't specify a namespace it takes the ```default``` namespace.
+
+```
+namespace n1
+
+int a = 1
+public int f() {}
+
+```
+It is declared a namespace called n1 with a global var and a function.
+
+```
+n1:f()
+```
+
+You have to call f() from another namespace by specifying the namespace thanks to public.
+```
+a = 2
+```
+You can assign ```a``` without specifying the namespace if you are in the same module or a in module with same namespace ```n1``` (thanks to default).
 
 ### Imports
+The import keyword permit to import a namespace in the current source of code.
 
 ### Scopes
+Each declaration (like global variable and function) has a scope, different scopes exist with different visibility level:
+- private: visible only into current module.
+- default: visible into current module and all modules declared with the same namespace.
+- public: visible into current module, in and out of the current namespace modules.
 
 ### Qualifiers
-
+All Variables can be declared with qualifiers:
+- const: represents a constant value, so a variable which cannot be modified after the first assignment.
 
